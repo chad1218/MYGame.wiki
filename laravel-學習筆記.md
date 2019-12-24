@@ -4,3 +4,5 @@
 
 英文教學
 https://laracasts.com/series/laravel-5-fundamentals/episodes/2
+
+composer require laravel/ui
